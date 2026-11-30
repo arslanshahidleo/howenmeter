@@ -1,0 +1,12 @@
+[
+  {
+    "Algorithm": "SHA256",
+    "Hash": "9CCC60F20AE4F473418170923B94A6E4912BC1313930AEDB5D4CBC58C4410504",
+    "Path": "D:\\AndroidTestProjects\\MeterApp\\app\\build\\outputs\\apk\\debug\\app-debug.apk"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "19FD337070B6861B1D950E3B2B5EDDD3D50986A560CB602BA93E13C42BFBE1CF",
+    "Path": "D:\\AndroidTestProjects\\MeterApp\\app\\build\\outputs\\apk\\release\\app-release-unsigned.apk"
+  }
+]

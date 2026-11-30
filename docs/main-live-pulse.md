@@ -1,0 +1,1 @@
+ENG-UI16: main debug meter display uses structured Howen bench readings for fare, distance and speed. Test K10000/raw scale2 only. Foreground ten-minute bounded capture; faults clear values. Splash/login unchanged. Production measurement contract remains OPEN. Acceptance: builds and unit tests; hardware pending.

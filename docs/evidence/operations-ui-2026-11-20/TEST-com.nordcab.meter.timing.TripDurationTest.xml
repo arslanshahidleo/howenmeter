@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.nordcab.meter.timing.TripDurationTest" tests="11" skipped="0" failures="0" errors="0" timestamp="2026-11-20T10:19:59.869Z" hostname="ARSLANSHAHID" time="0.005">
+  <properties/>
+  <testcase name="startsAtZeroAndIncludesStationaryOrSleepingTime" classname="com.nordcab.meter.timing.TripDurationTest" time="0.002"/>
+  <testcase name="sparseAndFrequentUpdatesGiveSameDuration" classname="com.nordcab.meter.timing.TripDurationTest" time="0.0"/>
+  <testcase name="corruptCheckpointRejected" classname="com.nordcab.meter.timing.TripDurationTest" time="0.001"/>
+  <testcase name="backwardsUpdatePreservesEvidenceAndStaysFaulted" classname="com.nordcab.meter.timing.TripDurationTest" time="0.0"/>
+  <testcase name="missingClockIsExplicitFault" classname="com.nordcab.meter.timing.TripDurationTest" time="0.0"/>
+  <testcase name="duplicateReadingsDoNotDoubleCount" classname="com.nordcab.meter.timing.TripDurationTest" time="0.0"/>
+  <testcase name="rebootRejectsEvenWhenNewUptimeIsGreater" classname="com.nordcab.meter.timing.TripDurationTest" time="0.0"/>
+  <testcase name="sameBootRestoredCheckpointContinuesFromOriginalStart" classname="com.nordcab.meter.timing.TripDurationTest" time="0.0"/>
+  <testcase name="maximumNonnegativeIntervalDoesNotOverflow" classname="com.nordcab.meter.timing.TripDurationTest" time="0.001"/>
+  <testcase name="stopFreezesDurationAndRetriesCannotExtendIt" classname="com.nordcab.meter.timing.TripDurationTest" time="0.0"/>
+  <testcase name="mixedBootCheckpointRejected" classname="com.nordcab.meter.timing.TripDurationTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

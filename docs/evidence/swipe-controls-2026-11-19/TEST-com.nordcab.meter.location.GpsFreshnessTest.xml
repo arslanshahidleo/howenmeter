@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.nordcab.meter.location.GpsFreshnessTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-11-19T15:44:09.104Z" hostname="ARSLANSHAHID" time="0.049">
+  <properties/>
+  <testcase name="thirtySecondBoundaryExpires" classname="com.nordcab.meter.location.GpsFreshnessTest" time="0.005"/>
+  <testcase name="simulatedFixNeverClaimsSatelliteReception" classname="com.nordcab.meter.location.GpsFreshnessTest" time="0.001"/>
+  <testcase name="freshSatelliteFixAndZeroCoordinatesAreValid" classname="com.nordcab.meter.location.GpsFreshnessTest" time="0.0"/>
+  <testcase name="futureAndMissingMonotonicTimesAreRejected" classname="com.nordcab.meter.location.GpsFreshnessTest" time="0.0"/>
+  <testcase name="outOfOrderUpdateIsExplicitlyInvalid" classname="com.nordcab.meter.location.GpsFreshnessTest" time="0.0"/>
+  <testcase name="invalidCoordinatesAndAccuracyAreNotRendered" classname="com.nordcab.meter.location.GpsFreshnessTest" time="0.026"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

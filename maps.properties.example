@@ -1,0 +1,3 @@
+# Copy to maps.properties and add restricted keys there. Never commit API keys.
+MAPS_API_KEY_DEBUG=
+MAPS_API_KEY_RELEASE=

@@ -1,0 +1,74 @@
+{
+  "date": "2026-11-18",
+  "artifacts": {
+    "debug": {
+      "path": "app\\build\\outputs\\apk\\debug\\app-debug.apk",
+      "sha256": "ec034ab7371bcc215ce88834283ed3d4d94f662282d0f3814d989eeb7f02fefd",
+      "bytes": 30568619
+    },
+    "release": {
+      "path": "app\\build\\outputs\\apk\\release\\app-release-unsigned.apk",
+      "sha256": "6f60e755d8e2a4ac8f355449002c67eaffebc7a6da40ddd93d76d8afec01f168",
+      "bytes": 22249182
+    }
+  },
+  "lint": {
+    "debug": [
+      {
+        "id": "OldTargetApi",
+        "severity": "Warning",
+        "message": "Not targeting the latest versions of Android; compatibility modes apply. Consider testing and updating this version. Consult the `android.os.Build.VERSION_CODES` javadoc for details."
+      },
+      {
+        "id": "AndroidGradlePluginVersion",
+        "severity": "Warning",
+        "message": "A newer version of com.android.application than 9.2.1 is available: 9.5.1"
+      },
+      {
+        "id": "GradleDependency",
+        "severity": "Warning",
+        "message": "A newer version of androidx.compose:compose-bom than 2026.02.01 is available: 2026.09.00"
+      },
+      {
+        "id": "NewerVersionAvailable",
+        "severity": "Warning",
+        "message": "A newer version of org.jetbrains.kotlin.plugin.compose than 2.2.10 is available: 2.4.21"
+      }
+    ],
+    "release": [
+      {
+        "id": "OldTargetApi",
+        "severity": "Warning",
+        "message": "Not targeting the latest versions of Android; compatibility modes apply. Consider testing and updating this version. Consult the `android.os.Build.VERSION_CODES` javadoc for details."
+      },
+      {
+        "id": "AndroidGradlePluginVersion",
+        "severity": "Warning",
+        "message": "A newer version of com.android.application than 9.2.1 is available: 9.5.1"
+      },
+      {
+        "id": "GradleDependency",
+        "severity": "Warning",
+        "message": "A newer version of androidx.compose:compose-bom than 2026.02.01 is available: 2026.09.00"
+      },
+      {
+        "id": "NewerVersionAvailable",
+        "severity": "Warning",
+        "message": "A newer version of org.jetbrains.kotlin.plugin.compose than 2.2.10 is available: 2.4.21"
+      }
+    ]
+  },
+  "checks": [
+    "debug: APK identity/SDK/backup/cleartext/components/permissions and lint checked",
+    "release: APK identity/SDK/backup/cleartext/components/permissions and lint checked",
+    "release dependency graph excludes interactive Compose tooling and test libraries; preview annotations retained",
+    "optimized release APK contains 9 legacy backup exclusions and 9 exclusions each for cloud backup/device transfer",
+    "all 10 historical snapshot SHA-256 hashes match originals at import"
+  ],
+  "not_run": [
+    "Howen installation/runtime/UI/instrumentation",
+    "physical backup or device transfer",
+    "fare/domain/command/persistence/payment tests (features not implemented)",
+    "conformity assessment"
+  ]
+}

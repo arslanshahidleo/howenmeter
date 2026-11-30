@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuites tests="2" failures="0" errors="0" skipped="0" time="16.25" timestamp="2026-11-17T20:49:35" hostname="localhost">
+  <testsuite name="com.nordcab.meter.LoginScreenTest" tests="2" failures="0" errors="0" skipped="0" time="13.081" timestamp="2026-11-17T20:49:35" hostname="localhost">
+    <properties>
+      <property name="device" value="AT5_V5 - 11" />
+      <property name="flavor" value="" />
+      <property name="project" value=":app" />
+    </properties>
+    <testcase name="credentialsCannotBypassUncommissionedDevice" classname="com.nordcab.meter.LoginScreenTest" time="8.556" />
+    <testcase name="recreationClearsCredentialInputAndVisibility" classname="com.nordcab.meter.LoginScreenTest" time="4.525" />
+  </testsuite>
+</testsuites>

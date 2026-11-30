@@ -1,0 +1,11 @@
+# Trip duration component v0.1 — 2026-11-19
+
+ENG-TIME01: nonnegative same-boot monotonic duration independent of callback frequency, wall clock and GPS. ENG-TIME02: immutable start/latest/stop/fault checkpoint; duplicate samples and stop retries idempotent. ENG-TIME03: missing boot identity, backwards observations or boot changes preserve known duration, expose no valid duration and latch explicit fault. Related ARC-01, TRP-01, GOV-04/FLT-03 (remain OPEN).
+
+Scope: pure Kotlin duration component plus suspend Android reader using elapsedRealtime and Settings.Global.BOOT_COUNT on IO dispatcher. No SDK pulse, tariff, UI or payment changes. No polling loop. Caller supplies observations and owns serialisation and transactionally persisted checkpoints. Start requires a valid clock reading. Stop freezes duration only when timing is valid. Existing stopped duration is historical across reboot; active duration cannot cross reboot. No pause subtraction: agreed parallel charging includes stationary time.
+
+Same-boot restoration is tested using explicit checkpoint reconstruction; durable storage, process-death orchestration and Howen clock-source validation are NOT implemented/verified here. Restore only on original enrolled device; boot count alone is not global device identity. Snapshot fields must come from protected storage. Missing/denied boot setting becomes unavailable, never assumed boot0. Wall-clock tariff integrity remains separate. Current screen still uses preview duration until trip coordinator connects this component.
+
+Acceptance: independent expected intervals, sparse/frequent/duplicate samples, same-boot restore, reboot with larger uptime, rollback, missing source, sticky faults, stop retry, range bounds and corrupt checkpoints. No hardware reset or power-loss test performed. Existing HOWEN-RESPONSE.md remains controlling evidence for interruption limitations.
+
+Validation: 11 new duration tests passed; all 33 JVM tests passed. Debug/release builds and lint passed (existing warnings remain). Evidence XML/logs in evidence/trip-duration-2026-11-19/. Android clock reader compiled; hardware-specific boot identity and real process/reboot tests remain pending. No device test/install needed for unchanged preview UI.

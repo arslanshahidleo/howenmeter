@@ -1,0 +1,52 @@
+[
+  {
+    "source": "D:\\AndroidTestProjects\\nordcab\\docs\\meter-app-master-checklist.md",
+    "snapshot": "docs/meter-app-master-checklist.md",
+    "sha256": "f4f9117deca02fea715d2b9c619011858c048b9d768aad6b5764cf28ecc8cc1c"
+  },
+  {
+    "source": "D:\\AndroidTestProjects\\nordcab\\docs\\meter-app-requirement-register.csv",
+    "snapshot": "docs/meter-app-requirement-register.csv",
+    "sha256": "ea576d287a8f788874cd0dcf913885695bc7ad97cf852e6afb55457ee2f65c7e"
+  },
+  {
+    "source": "D:\\AndroidTestProjects\\nordcab\\docs\\norway-taximeter-requirements.md",
+    "snapshot": "docs/norway-taximeter-requirements.md",
+    "sha256": "33b19ec613cb967f7d48359ee77fd6c4fdc5c541f7cf0a9c2b5097e1ccca7da7"
+  },
+  {
+    "source": "D:\\AndroidTestProjects\\nordcab\\docs\\system-architecture.md",
+    "snapshot": "docs/reference/system-architecture-historical.md",
+    "sha256": "287d7b8f2de5dd8e141f302947e055397e40492b339274822ba2894586b4bfa9"
+  },
+  {
+    "source": "D:\\AndroidTestProjects\\nordcab\\docs\\meter-owner-complete-checklist.md",
+    "snapshot": "docs/reference/meter-owner-complete-checklist.md",
+    "sha256": "59290199a482cefb6996490cd5303e885e3593e0a780cac173c8064f024b051c"
+  },
+  {
+    "source": "D:\\AndroidTestProjects\\nordcab\\meter\\docs\\engineering-baseline.md",
+    "snapshot": "docs/reference/engineering-baseline-v0.1-historical.md",
+    "sha256": "a5af53546dbe6d99317fde9de4ba29f5a78815a9313e09fc7029567e42bf219b"
+  },
+  {
+    "source": "D:\\AndroidTestProjects\\nordcab\\docs\\NordCab Meter App Requirements and Verification Checklist.docx",
+    "snapshot": "docs/reference/NordCab Meter App Requirements and Verification Checklist.docx",
+    "sha256": "ad27b0c6111b339b3a5f384d3bd349a2dc3a0bce33d2f748ec5a1b6e175cde9f"
+  },
+  {
+    "source": "D:\\AndroidTestProjects\\nordcab\\docs\\NordCab Complete Plain English Meter Checklist.docx",
+    "snapshot": "docs/reference/NordCab Complete Plain English Meter Checklist.docx",
+    "sha256": "aeeb33232c71196c994fd92bb31e6794aef421c93f2de9e2b7552bfb2ccf5a0e"
+  },
+  {
+    "source": "D:\\AndroidTestProjects\\nordcab\\docs\\NordCab Simple Guide for Arslan.docx",
+    "snapshot": "docs/reference/NordCab Simple Guide for Arslan.docx",
+    "sha256": "b69df90dbc2140e11802f236700d4801e02492b54dbf245249555cbb8d310cc3"
+  },
+  {
+    "source": "D:\\AndroidTestProjects\\nordcab\\diagnostics\\v5\\evidence-2026-11-17\\RESULTS.md",
+    "snapshot": "docs/evidence/howen-v5-2026-11-17/RESULTS.md",
+    "sha256": "4df0f47bb161a3a75167d8b1c0458850bbb2bd93525ee8da5d4fa0ddeb71764a"
+  }
+]

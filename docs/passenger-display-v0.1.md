@@ -1,0 +1,7 @@
+# Passenger display readability increment — 2026-11-19
+
+Scope: enlarge the approved light meter panel and increase fare/units/metric contrast and weight. Related UI-01/02/07 and ENG-UI05. ENG-UI09: landscape console width440dp at1024x600; fare88sp extra-bold, NOK26sp bold, distance/time32sp bold, labels16sp with dark text. Essential values remain at top; driver shortcuts may scroll. Preserve unavailable values until authoritative meter state exists. No dummy tariff/fare or measurement changes.
+
+Acceptance: build/lint, inspect actual Howen layout with estimator closed/open, no clipped essential labels. Back-seat readability, sunlight/glare/night and mounted-view acceptance require user checks in the vehicle; screenshot alone cannot establish passenger legibility. Large real fare widths need validation when the fare-state integration is implemented.
+
+Validation: assembleDebug + lintDebug passed (35s). Actual Howen1024x600 inspected with estimator closed and open: larger fare, units, metrics and tariff visible; estimator does not cover fare console. Secondary driver shortcuts scroll below essential display. Google tiles and GPS marker also observed loaded during this check. Screenshots in evidence/passenger-display-2026-11-19 are local evidence and include the map area. No numeric sample fare injected into live state. No new automated tests needed for this presentation-only change. Actual mounted back-seat viewing, glare/night and realistic fare digit lengths remain OPEN.

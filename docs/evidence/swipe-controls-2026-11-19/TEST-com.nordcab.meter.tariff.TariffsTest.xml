@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.nordcab.meter.tariff.TariffsTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-11-19T15:44:09.162Z" hostname="ARSLANSHAHID" time="0.086">
+  <properties/>
+  <testcase name="unsupportedBoundaryPolicyRejected" classname="com.nordcab.meter.tariff.TariffsTest" time="0.021"/>
+  <testcase name="osloBoundariesAndWeekend" classname="com.nordcab.meter.tariff.TariffsTest" time="0.046"/>
+  <testcase name="parallelAndMinimum" classname="com.nordcab.meter.tariff.TariffsTest" time="0.003"/>
+  <testcase name="fixedIncludesEverythingAndHistoryRetainsType" classname="com.nordcab.meter.tariff.TariffsTest" time="0.001"/>
+  <testcase name="extensibleCatalogAndFrozenCopy" classname="com.nordcab.meter.tariff.TariffsTest" time="0.01"/>
+  <testcase name="negativeMeasurementRejected" classname="com.nordcab.meter.tariff.TariffsTest" time="0.0"/>
+  <testcase name="exactRoundingOnlyOnce" classname="com.nordcab.meter.tariff.TariffsTest" time="0.0"/>
+  <testcase name="overflowIsNotSilentlyWrapped" classname="com.nordcab.meter.tariff.TariffsTest" time="0.001"/>
+  <testcase name="unknownHolidayRejected" classname="com.nordcab.meter.tariff.TariffsTest" time="0.0"/>
+  <testcase name="alternativeChargingPolicies" classname="com.nordcab.meter.tariff.TariffsTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuites tests="8" failures="0" errors="0" skipped="0" time="46.264" timestamp="2026-11-18T20:05:45" hostname="localhost">
+  <testsuite name="com.nordcab.meter.GpsScreenTest" tests="2" failures="0" errors="0" skipped="0" time="15.223" timestamp="2026-11-18T20:05:45" hostname="localhost">
+    <properties>
+      <property name="device" value="AT5_V5 - 11" />
+      <property name="flavor" value="" />
+      <property name="project" value=":app" />
+    </properties>
+    <testcase name="locationCollectionStopsWhenScreenIsNotVisible" classname="com.nordcab.meter.GpsScreenTest" time="10.699" />
+    <testcase name="permissionSignalLossAndSimulationRemainExplicit" classname="com.nordcab.meter.GpsScreenTest" time="4.524" />
+  </testsuite>
+  <testsuite name="com.nordcab.meter.LoginScreenTest" tests="2" failures="0" errors="0" skipped="0" time="8.555" timestamp="2026-11-18T20:05:45" hostname="localhost">
+    <properties>
+      <property name="device" value="AT5_V5 - 11" />
+      <property name="flavor" value="" />
+      <property name="project" value=":app" />
+    </properties>
+    <testcase name="credentialsCannotBypassUncommissionedDevice" classname="com.nordcab.meter.LoginScreenTest" time="4.693" />
+    <testcase name="recreationClearsCredentialInputAndVisibility" classname="com.nordcab.meter.LoginScreenTest" time="3.862" />
+  </testsuite>
+  <testsuite name="com.nordcab.meter.MainMeterScreenTest" tests="4" failures="0" errors="0" skipped="0" time="19.505" timestamp="2026-11-18T20:05:45" hostname="localhost">
+    <properties>
+      <property name="device" value="AT5_V5 - 11" />
+      <property name="flavor" value="" />
+      <property name="project" value=":app" />
+    </properties>
+    <testcase name="estimateIsOnDemandAndCannotInventAFare" classname="com.nordcab.meter.MainMeterScreenTest" time="7.699" />
+    <testcase name="backClosesPanelWithoutLeavingMeter" classname="com.nordcab.meter.MainMeterScreenTest" time="3.212" />
+    <testcase name="startRequiresTariffAndCannotFabricateATrip" classname="com.nordcab.meter.MainMeterScreenTest" time="4.889" />
+    <testcase name="recreationDiscardsAddressDraftAndLeavesSetupBlocked" classname="com.nordcab.meter.MainMeterScreenTest" time="3.705" />
+  </testsuite>
+</testsuites>

@@ -1,0 +1,1 @@
+ENG-UI12 presentation update: user reference 2026-11-21. Acceptance: summary strip; overview/vehicle left; journey/financial right; full-screen back navigation preserved. No inferred addresses, VAT or fare components. Receipt actions gated pending verified receipt data. Unit/build validation run; user performs visual review.

@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">NordCab Meter</string>
+    <string name="brand_name">NORDCAB</string>
+    <string name="meter_title">Meter setup</string>
+    <string name="commissioning_status">Not commissioned</string>
+    <string name="commissioning_description">This meter is not available for taxi service.</string>
+    <string name="commissioning_detail">Authorized setup and measurement checks are required before use.</string>
+    <string name="login_brand_product">METER</string>
+    <string name="login_brand_heading">Your shift\nstarts here.</string>
+    <string name="login_brand_description">One place for your trips,\nfares and payments.</string>
+    <string name="login_driver_access">DRIVER ACCESS</string>
+    <string name="login_title">Welcome back</string>
+    <string name="login_subtitle">Sign in to your NordCab meter.</string>
+    <string name="login_driver_id">Driver ID</string>
+    <string name="login_driver_hint">Enter your driver ID</string>
+    <string name="login_password">Password</string>
+    <string name="login_password_hint">Enter your password</string>
+    <string name="login_show_password">Show password</string>
+    <string name="login_hide_password">Hide password</string>
+    <string name="login_sign_in">Sign in</string>
+    <string name="login_setup_title">Device setup required</string>
+    <string name="login_setup_detail">Sign-in will be available once this meter is set up.</string>
+    <string name="login_support">Need access? Contact your fleet administrator.</string>
+</resources>

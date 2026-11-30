@@ -1,0 +1,28 @@
+# NordCab trip reference — 2026-11-19
+
+Source: D:/AndroidTestProjects/nordcab/app/src/main/java/com/app/nordcab/. Read-only inspection; no driver or PAX code modified or copied. Native View/Activity/Room/communication dependencies are unsuitable for direct reuse in the isolated Compose meter. No root LICENSE file found in file inventory; implementation is original, using observed behaviour as reference, without vendor assets/keys.
+
+## Controls and transitions
+MainActivity.kt:319 setupTripSwipe: horizontal drag, 60% threshold, reset160ms. Existing ACTION_CANCEL also advances state: deliberately NOT reproduced. Meter control requires completed drag; tap, short drag, cancellation, disabled Stop do nothing. Start opens configuration only; commissioning/command gate unchanged. ENG-UI11 acceptance: physical swipe regression, cancel/short/tap rejection and disabled Stop. Normal phone command ownership remains ADR-003; no new tablet billing authority.
+MainActivity.kt:365 advanceTripState: shift and meter connection gate start; fixed/flexible tariff chosen before beginTrip. Stop updates fare, snapshots payment data, holds trip for payment, opens payment options. TripStatus.kt: IDLE/STARTED/PAUSED/PAYMENT_PENDING/CANCELLED/ENDED. These describe driver behaviour, not approved meter state transitions.
+
+## Complete stored ride field inventory
+RideEntity.kt (Room rides table): id (local generated key), tourId; shiftStartedAtMillis, startedAtMillis, endedAtMillis; tariffMode; fare, minimumRate, distanceMeters, durationSeconds, waitingTimeSeconds, extraCharges, tollCharges, currency; nullable startLatitude/startLongitude/endLatitude/endLongitude; driverName/driverId; vehicleModel/vehiclePlate/vehicleColor; paymentMethod/paymentStatus; wastedReason; generalCreditBusinessName/generalCreditReferenceNumber; synced.
+Payment status constants: not_required, pending, paid, failed, unknown. Payment uncertainty must remain separate from trip end. Optional credit/account references and precise locations require scoped access/retention decisions before copying into meter storage.
+MainActivity.kt:1110 constructs record on finish. IMPORTANT: minimumRate receives perKmRate for flexible rides, NOT a minimum fare. Never map it to MeterApp minimumOre. Wasted-trip path sets fare0; not imported as a meter billing rule.
+
+## Active values / units
+MainActivity.kt:1059 startTripTracking: resets tripDistanceMeters, waitingTimeSeconds, lastVehicleTimestampMillis, extras/tolls; records elapsedRealtime and wall timestamp, paused timestamps/totals, activeTripId and endpoint locations; sets fixed or base fare; starts data source/timer. Timer formats mm:ss or HH:mm:ss; duration seconds and distance kilometres sent to payment UI. Stored distance is metres; transport distance is km.
+MainActivity.kt:1400+ meter/PAX JSON: type, tripId, status, fare, currency, distanceKm, durationSeconds, tariff, driverName, taxiNumber (driverId), registrationNumber (vehiclePlate). Keep working payment transport unchanged; these aliases are not proof of correct backend identity semantics.
+
+## Fare settings and differences
+FareSettings.kt: baseFare, perKmRate, waitingChargePerMinute, waitingSpeedThresholdKmh, currency. Old defaults 50/20/5/5kmh are NOT current Deluxe prices. FareCalculator.kt: Double-based base+distance+waiting+extras+tolls, waiting below speed threshold, negatives clamped. Existing FareCalculatorTest.kt present. MeterApp instead uses exact ore arithmetic, parallel time/distance, explicit invalid-input rejection, versioned immutable pricing and inclusive fixed fare per user decisions. No GPS distance, Double accumulation, speed-threshold waiting or silent clamping imported.
+
+## Meter history mapping to implement later
+Reuse concepts: stable trip/shift IDs; start/end time; passenger-band and fixed/metered classification; currency; distance/time; driver/vehicle assignment; payment references/status. Add authenticated company/device scope, tariff/calibration/rules versions, boot/measurement provenance, command IDs, audit/outbox and uncertainty. Money integer ore; explicit distance/time units. Current TripFareRecord only models pricing payload, not durable history. Reference gathering does not implement persistence, payments or production state transitions.
+
+Additional inspected sources: RideDao.kt queries by date/range/shift and tracks unsynced records; payment updates mark records unsynced again. BackendRideRemoteDataSource.kt maps the stored ride fields to UpsertRideRequest, falls back to local-id tour identifiers, and defaults missing response values. MeterApp must preserve unknown values and use authenticated server tenant/driver scope rather than relying on its client-side filter. FareCalculatorTest.kt covers complete breakdown, strict speed threshold and clamping; those expectations are historical driver tests, not MeterApp tariff acceptance.
+
+Verification: 22 existing JVM unit tests and all 12 Howen Android 11 interaction tests passed; debug/release builds and lint passed. New regression checks tap, short drag, cancellation, disabled Stop and full Start swipe. Evidence in evidence/swipe-controls-2026-11-19/. Stop has no enabled runtime state until authoritative trips are implemented.
+
+Correction ADR-021: NordCab uses one control switching Start/Stop, not two adjacent controls. MeterApp now renders one full-width state-driven component. Preview stays idle until real trip activation exists. Added state-switch/action-routing device test; compiled but device execution blocked by disconnected Howen on this increment. See single-swipe-build.log for local checks and single-swipe-checks.log for blocked device attempt.

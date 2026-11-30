@@ -1,0 +1,13 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application>
+        <activity android:name=".bench.BenchActivity" android:exported="true" android:label="Meter Pulse Bench">
+            
+        </activity>
+        <activity android:name=".MeterPreviewActivity" android:exported="true" android:label="Meter UI Preview" android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

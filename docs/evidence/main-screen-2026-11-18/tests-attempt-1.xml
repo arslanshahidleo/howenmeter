@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuites tests="5" failures="2" errors="0" skipped="0" time="60.953" timestamp="2026-11-18T11:01:49" hostname="localhost">
+  <testsuite name="com.nordcab.meter.LoginScreenTest" tests="2" failures="0" errors="0" skipped="0" time="22.99" timestamp="2026-11-18T11:01:49" hostname="localhost">
+    <properties>
+      <property name="device" value="Pixel_Tablet_API_34(AVD) - 14" />
+      <property name="flavor" value="" />
+      <property name="project" value=":app" />
+    </properties>
+    <testcase name="credentialsCannotBypassUncommissionedDevice" classname="com.nordcab.meter.LoginScreenTest" time="13.194" />
+    <testcase name="recreationClearsCredentialInputAndVisibility" classname="com.nordcab.meter.LoginScreenTest" time="9.796" />
+  </testsuite>
+  <testsuite name="com.nordcab.meter.MainMeterScreenTest" tests="3" failures="2" errors="0" skipped="0" time="32.226" timestamp="2026-11-18T11:01:49" hostname="localhost">
+    <properties>
+      <property name="device" value="Pixel_Tablet_API_34(AVD) - 14" />
+      <property name="flavor" value="" />
+      <property name="project" value=":app" />
+    </properties>
+    <testcase name="estimateIsOnDemandAndCannotInventAFare" classname="com.nordcab.meter.MainMeterScreenTest" time="13.906">
+      <failure>java.lang.AssertionError: Failed: assertDoesNotExist.
+Reason: Did not expect any node but found '1' node that satisfies: (Text + InputText + EditableText contains 'Calculate estimate' (ignoreCase: false))
+Node found:
+Node #325 at (l=682.0, t=261.0, r=992.0, b=309.0)px
+Role = 'Button'
+Shape = 'RoundedCornerShape(topStart = CornerSize(size = 12.0.dp), topEnd = CornerSize(size = 12.0.dp), bottomEnd = CornerSize(size = 12.0.dp), bottomStart = CornerSize(size = 12.0.dp))'
+Text = '[Calculate estimate]'
+[Disabled]
+Actions = [ClearTextSubstitution, GetTextLayoutResult, OnClick, SetTextSubstitution, ShowTextSubstitution]
+MergeDescendants = 'true'
+Has 8 siblings
+
+at androidx.compose.ui.test.SemanticsNodeInteraction.assertDoesNotExist(SemanticsNodeInteraction.kt:101)
+at com.nordcab.meter.MainMeterScreenTest.estimateIsOnDemandAndCannotInventAFare(MainMeterScreenTest.kt:22)
+</failure>
+    </testcase>
+    <testcase name="backClosesPanelWithoutLeavingMeter" classname="com.nordcab.meter.MainMeterScreenTest" time="8.046">
+      <failure>java.lang.IllegalStateException: No compose hierarchies found in the app. Possible reasons include: (1) the Activity that calls setContent did not launch; (2) setContent was not called; (3) setContent was called before the ComposeTestRule ran. If setContent is called by the Activity, make sure the Activity is launched after the ComposeTestRule runs
+at androidx.compose.ui.test.TestOwnerKt.getAllSemanticsNodes(TestOwner.kt:106)
+at androidx.compose.ui.test.SemanticsNodeInteraction.fetchSemanticsNodes$ui_test(SemanticsNodeInteraction.kt:64)
+at androidx.compose.ui.test.SemanticsNodeInteraction.fetchSemanticsNodes$ui_test$default(SemanticsNodeInteraction.kt:59)
+at androidx.compose.ui.test.AndroidAssertions_androidKt.checkIsDisplayed(AndroidAssertions.android.kt:29)
+at androidx.compose.ui.test.AssertionsKt.isDisplayed(Assertions.kt:351)
+at androidx.compose.ui.test.AssertionsKt.assertIsDisplayed(Assertions.kt:33)
+at com.nordcab.meter.MainMeterScreenTest.backClosesPanelWithoutLeavingMeter(MainMeterScreenTest.kt:32)
+</failure>
+    </testcase>
+    <testcase name="recreationDiscardsAddressDraftAndLeavesSetupBlocked" classname="com.nordcab.meter.MainMeterScreenTest" time="10.274" />
+  </testsuite>
+</testsuites>

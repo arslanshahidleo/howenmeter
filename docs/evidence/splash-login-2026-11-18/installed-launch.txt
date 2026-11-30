@@ -1,0 +1,7 @@
+Starting: Intent { cmp=com.nordcab.meter.dev/com.nordcab.meter.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.nordcab.meter.dev/com.nordcab.meter.MainActivity
+TotalTime: 4629
+WaitTime: 4633
+Complete

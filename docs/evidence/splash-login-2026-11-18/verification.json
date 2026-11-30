@@ -1,0 +1,85 @@
+{
+  "date": "2026-11-18",
+  "device": {
+    "model": "AT5 V5",
+    "android": "11",
+    "resolution": "1024x600",
+    "density_dpi": 160,
+    "build": "rk3568_r-userdebug 11 RD2A.211001.002 eng.tcz.20260605.153205 release-keys"
+  },
+  "tests": {
+    "tests": "2",
+    "failures": "0",
+    "errors": "0",
+    "skipped": "0",
+    "time": "16.25",
+    "timestamp": "2026-11-17T20:49:35",
+    "hostname": "localhost"
+  },
+  "lint": {
+    "debug": [
+      {
+        "id": "OldTargetApi",
+        "severity": "Warning",
+        "message": "Not targeting the latest versions of Android; compatibility modes apply. Consider testing and updating this version. Consult the `android.os.Build.VERSION_CODES` javadoc for details."
+      },
+      {
+        "id": "VectorRaster",
+        "severity": "Warning",
+        "message": "Limit vector icons sizes to 200\u00d7200 to keep icon drawing fast; see https://developer.android.com/studio/write/vector-asset-studio#when for more"
+      },
+      {
+        "id": "AndroidGradlePluginVersion",
+        "severity": "Warning",
+        "message": "A newer version of com.android.application than 9.2.1 is available: 9.5.1"
+      },
+      {
+        "id": "GradleDependency",
+        "severity": "Warning",
+        "message": "A newer version of androidx.compose:compose-bom than 2026.02.01 is available: 2026.09.00"
+      },
+      {
+        "id": "NewerVersionAvailable",
+        "severity": "Warning",
+        "message": "A newer version of org.jetbrains.kotlin.plugin.compose than 2.2.10 is available: 2.4.21"
+      }
+    ],
+    "release": [
+      {
+        "id": "OldTargetApi",
+        "severity": "Warning",
+        "message": "Not targeting the latest versions of Android; compatibility modes apply. Consider testing and updating this version. Consult the `android.os.Build.VERSION_CODES` javadoc for details."
+      },
+      {
+        "id": "VectorRaster",
+        "severity": "Warning",
+        "message": "Limit vector icons sizes to 200\u00d7200 to keep icon drawing fast; see https://developer.android.com/studio/write/vector-asset-studio#when for more"
+      },
+      {
+        "id": "AndroidGradlePluginVersion",
+        "severity": "Warning",
+        "message": "A newer version of com.android.application than 9.2.1 is available: 9.5.1"
+      },
+      {
+        "id": "GradleDependency",
+        "severity": "Warning",
+        "message": "A newer version of androidx.compose:compose-bom than 2026.02.01 is available: 2026.09.00"
+      },
+      {
+        "id": "NewerVersionAvailable",
+        "severity": "Warning",
+        "message": "A newer version of org.jetbrains.kotlin.plugin.compose than 2.2.10 is available: 2.4.21"
+      }
+    ]
+  },
+  "artifacts": {
+    "debug": {
+      "path": "app/build/outputs/apk/debug/app-debug.apk",
+      "sha256": "2c6bb205c4b9caa508f7a55f6d729b5c74074daaf48f348ad94fdaa55bc35567"
+    },
+    "release": {
+      "path": "app/build/outputs/apk/release/app-release-unsigned.apk",
+      "sha256": "2a3582fa3abe3c85a36c31743526cb357aaa62f715dab9bc69b15826ff1af8df"
+    }
+  }
+}

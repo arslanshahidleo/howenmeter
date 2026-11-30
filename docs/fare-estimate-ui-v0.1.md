@@ -1,0 +1,9 @@
+# Fare estimate panel v0.1 — 2026-11-19
+
+Scope: UI-07 / ENG-UI07 presentation update to supplied popup; no routing, tariff, metering, power or trip state implementation. ADR-016. Acceptance: full-height white right sheet over dimmed map; pickup/destination fields; navy calculate button; rose sample cost card with distance/time; anchored Close / Apply to Fixed; Close/Back/recreation discard draft. Existing fare remains visible.
+
+Debug host injects sample addresses, range and metrics. Explicit Sample only label and disclaimer distinguish these from a calculated quote. Editing either address immediately invalidates the sample; it can only be shown again for the exact sample pair. Without an injected sample calculation stays disabled. Apply remains disabled pending real route/tariff and authenticated fixed-fare contracts (OPEN). No address persistence/logging or new network calls. Google attribution uses existing 374dp sheet padding. Release has no sample literals/host entry.
+
+User requested automated verification and will review appearance. Unit tests cover absent provider, invalidation and restored draft; device tests cover sample labels, disabled application, clearing drafts, unchanged fare plus existing GPS/login regressions. Actual outcomes recorded below after execution.
+
+Validation: debug/release APK builds, debug/release lint and all 10 unit tests passed (6 GPS + 4 estimate draft; no failures/errors/skips). Build log, unit XML, lint XML and APK hash archived in evidence/fare-estimate-ui-2026-11-19/. Connected test attempt was blocked: no connected devices; user confirmed Howen disconnected. Interaction tests added/compiled but not executed for this increment. No installation or manual visual review performed. Related presentation acceptance also ENG-UI06 (on-demand clearing). Real routing and fixed-fare application remain OPEN.

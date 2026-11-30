@@ -1,0 +1,25 @@
+Design a modern native Android taxi-meter app called NordCab for a Howen 7-inch landscape display, exactly1024×600. Prioritize polished visual design and passenger readability while retaining large touch targets.
+
+Create three coherent screens: main meter with map; main meter with Estimate fare panel open; tariff selection before trip start.
+
+MAIN SCREEN
+- Slim header: NordCab wordmark, device/phone status, time. Use NordCab crimson #B92337 with a tasteful light palette; avoid all-black surfaces, dull pink washes, heavy borders and excessive cards.
+- Left about40%: bold FARE heading and unboxed fare248,50NOK, distance8,42km, duration18:36, tariff Day /1–4passengers. Fare about56–64px, metrics24–28px; strong contrast for rear passengers.
+- Start trip and Stop trip controls; disabled state where inapplicable. These are proposed controls, not proof that trip operations are connected.
+- Bottom shortcuts History, Shift, More must fit within600px together with all essential information, without scrolling in the default landscape screen. Emergency controls secondary under More if space requires.
+- Right about60%: Google map with current-location marker, recenter control and floating Estimate fare button. Preserve Google attribution and map controls.
+- No turn-by-turn navigation, next-turn instructions or route guidance. Default estimator closed.
+
+ESTIMATOR
+- Slide-in right panel opened only by Estimate fare, with clear close control.
+- From defaults to current location but editable; To is address search or map selection.
+- Calculate estimate, then show distance, expected duration and estimated fare separately from actual meter fare.
+- Use fictional example estimate values; show Estimate only, not a fixed-price quote.
+- Actual fare stays visible beside panel.
+
+TRIP START/TARIFF
+- Start opens passenger group1–4 or5–8 and choice Metered fare / Agreed fixed price.
+- Metered tariff shows Day, Evening, Night, Weekend or Holiday based on Europe/Oslo schedule; fixed price shows NOK amount input and confirmation.
+- Confirm/Cancel actions with clear state, no guessed tariff values. Tariff reference: https://deluxetaxi.no/priser/ . Schedule ambiguity and actual configuration will be resolved separately.
+
+Make it feel like a carefully designed premium mobility product, with consistent spacing, restrained icons and clean typography. No setup badge and no card around the fare. All values are dummy design data. Include a discreet DESIGN PREVIEW label. Native Compose implementation will follow the selected design; do not add unrelated features.
